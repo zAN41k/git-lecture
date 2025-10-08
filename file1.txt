@@ -1,1 +1,2 @@
 test message
+file1 one was changed
