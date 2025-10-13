@@ -1,1 +1,2 @@
 Update from local repo
+conflicts from remote repo
