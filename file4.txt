@@ -3,4 +3,4 @@ conflicts from local
 conflicts from remote repo
 
 
-here local phpshtorm
+here again remote repo conflict
